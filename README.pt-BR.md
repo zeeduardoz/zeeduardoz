@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/banner.gif" alt="Pixel art: José numa mesa no deck da montanha no entardecer azul, com notebook, café e cerveja. Senior Software Engineer, AI Engineer, Full-Stack e Mobile" width="100%"/>
+  <img src="assets/banner.gif" alt="Pixel art: José dentro da cabana, diante de um vidro panorâmico com montanhas nevadas e o lago no entardecer azul, programando com café e cerveja enquanto a Pandora, sua american bully cinza, dorme no tapete. Senior Software Engineer, AI Engineer, Full-Stack e Mobile" width="100%"/>
 
   <p>
     <a href="https://joselopes.me"><img src="https://img.shields.io/badge/joselopes.me-0b6e69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"/></a>
@@ -83,6 +83,6 @@ Duas estradas, percorridas ao mesmo tempo: a **estrada das empresas**, pelos lug
 - 🎮 Leitura e criar apps por diversão.
 
 <div align="center">
-  <img src="assets/adventure.gif" alt="Pixel art: José sentado na ponta de um píer no lago com uma cerveja, olhando as montanhas no entardecer azul" width="100%"/>
+  <img src="assets/adventure.gif" alt="Pixel art: José pescando na ponta de um píer no lago com uma cerveja e a Pandora ao lado, olhando as montanhas no entardecer azul" width="100%"/>
   <p><i>Obrigado pela visita. Todo dia bom termina no lago, com as montanhas e uma cerveja amanteigada.</i></p>
 </div>
