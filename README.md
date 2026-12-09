@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/banner.gif" alt="José Eduardo Lopes, Senior Software Engineer, AI Engineer, Full-Stack and Mobile" width="100%"/>
+  <img src="assets/banner.gif" alt="Pixel art: José at a desk on a mountain deck at blue dusk, with a laptop, coffee and a beer. Senior Software Engineer, AI Engineer, Full-Stack and Mobile" width="100%"/>
 
   <p>
     <a href="https://joselopes.me"><img src="https://img.shields.io/badge/joselopes.me-0b6e69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
@@ -83,6 +83,6 @@ Two roads, walked at the same time: the **hired road**, through the companies I'
 - 🎮 Reading and building apps just for fun.
 
 <div align="center">
-  <img src="assets/adventure.gif" alt="Pixel art: a traveler in a pointed hat walks through the mountains at sunset to a tavern" width="100%"/>
-  <p><i>Thanks for visiting, traveler. Every good journey ends at a tavern with a different beer.</i></p>
+  <img src="assets/adventure.gif" alt="Pixel art: José sitting at the end of a lake pier with a beer, watching the mountains at blue dusk" width="100%"/>
+  <p><i>Thanks for visiting. Every good day ends by the lake, with the mountains and a buttery beer.</i></p>
 </div>
