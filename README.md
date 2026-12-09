@@ -78,11 +78,11 @@ Two roads, walked at the same time: the **hired road**, through the companies I'
 
 - 📖 A big fan of **The Lord of the Rings** (you may have noticed).
 - 🏔️ 9 countries so far, always chasing culture, mountain landscapes and architecture.
-- 🍻 Always up for trying a different beer.
+- 🍻 Always up for trying a different beer. Favorite: a wheat beer (white beer), admiring that buttery color in the glass.
 - ⚔️ Always up for a good MMORPG.
 - 🎮 Reading and building apps just for fun.
 
 <div align="center">
   <img src="assets/adventure.gif" alt="Pixel art: José fishing at the end of a lake pier with a beer and Pandora by his side, watching the mountains at blue dusk" width="100%"/>
-  <p><i>Thanks for visiting. Every good day ends by the lake, with the mountains and a buttery beer.</i></p>
+  <p><i>Thanks for visiting. Every good day ends by the lake, with the mountains and a wheat beer glowing buttery yellow in the glass.</i></p>
 </div>

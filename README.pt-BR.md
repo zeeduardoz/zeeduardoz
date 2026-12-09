@@ -78,11 +78,11 @@ Duas estradas, percorridas ao mesmo tempo: a **estrada das empresas**, pelos lug
 
 - 📖 Muito fã de **O Senhor dos Anéis** (talvez você tenha percebido).
 - 🏔️ 9 países até agora, sempre atrás de cultura, paisagens de montanha e arquitetura.
-- 🍻 Sempre topo provar uma cerveja diferente.
+- 🍻 Sempre topo provar uma cerveja diferente. A preferida é de trigo (white beer), apreciando aquela cor amanteigada no copo.
 - ⚔️ Fã de um bom MMORPG.
 - 🎮 Leitura e criar apps por diversão.
 
 <div align="center">
   <img src="assets/adventure.gif" alt="Pixel art: José pescando na ponta de um píer no lago com uma cerveja e a Pandora ao lado, olhando as montanhas no entardecer azul" width="100%"/>
-  <p><i>Obrigado pela visita. Todo dia bom termina no lago, com as montanhas e uma cerveja amanteigada.</i></p>
+  <p><i>Obrigado pela visita. Todo dia bom termina no lago, com as montanhas e uma cerveja de trigo com aquela cor amanteigada no copo.</i></p>
 </div>
