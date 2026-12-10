@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/banner.gif" alt="Pixel art: José dentro da cabana, diante de um vidro panorâmico com montanhas nevadas e o lago no entardecer azul, programando com café e cerveja enquanto a Pandora, sua american bully cinza, dorme no tapete. Senior Software Engineer, AI Engineer, Full-Stack e Mobile" width="100%"/>
+  <img src="assets/banner.gif" alt="Ilustração impressa em retícula: um vale de outono com rio, montanhas nevadas e a cabana de madeira do José com vidro panorâmico, com nuvens passando. Senior Software Engineer, AI Engineer, Full-Stack e Mobile" width="100%"/>
 
   <p>
     <a href="https://joselopes.me"><img src="https://img.shields.io/badge/joselopes.me-0b6e69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"/></a>
@@ -22,7 +22,7 @@ Meus companheiros de viagem favoritos hoje são agentes de AI. Crio agentes espe
 
 Duas estradas, percorridas ao mesmo tempo: a **estrada das empresas**, pelos lugares onde trabalhei, e a **estrada do fundador**, pelos produtos que construo no meu estúdio.
 
-<img src="assets/journey.pt.gif" alt="Mapa em pixel art: a estrada das empresas vai da NicNet ao Albert Einstein, à Q2 Ingressos e à Suframa (Paipe), onde estou hoje; a estrada do fundador vai da DustShop à Heartzzu e à Ingresser" width="100%"/>
+<img src="assets/journey.pt.gif" alt="Mapa impresso em retícula: a estrada das empresas vai da NicNet ao Albert Einstein, à Q2 Ingressos e à Suframa (Paipe), onde estou hoje; a estrada do fundador vai da DustShop à Heartzzu e à Ingresser" width="100%"/>
 
 <table>
   <tr>
@@ -83,6 +83,6 @@ Duas estradas, percorridas ao mesmo tempo: a **estrada das empresas**, pelos lug
 - 🎮 Leitura e criar apps por diversão.
 
 <div align="center">
-  <img src="assets/adventure.gif" alt="Pixel art: José pescando na ponta de um píer no lago com uma cerveja e a Pandora ao lado, olhando as montanhas no entardecer azul" width="100%"/>
+  <img src="assets/adventure.gif" alt="Ilustração impressa em retícula: o José pescando na ponta do píer do lago no entardecer azul, com uma cerveja de trigo e a Pandora, sua american bully cinza, sentada ao lado sob as estrelas" width="100%"/>
   <p><i>Obrigado pela visita. Todo dia bom termina no lago, com as montanhas e uma cerveja de trigo com aquela cor amanteigada no copo.</i></p>
 </div>

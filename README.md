@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/banner.gif" alt="Pixel art: José inside his cabin behind a panoramic window with snowy mountains and a lake at blue dusk, coding with coffee and a beer while Pandora, his grey American Bully, sleeps on the rug. Senior Software Engineer, AI Engineer, Full-Stack and Mobile" width="100%"/>
+  <img src="assets/banner.gif" alt="Halftone print illustration: an autumn valley with a river, snowy mountains and José's wooden cabin with a panoramic window, clouds drifting by. Senior Software Engineer, AI Engineer, Full-Stack and Mobile" width="100%"/>
 
   <p>
     <a href="https://joselopes.me"><img src="https://img.shields.io/badge/joselopes.me-0b6e69?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
@@ -22,7 +22,7 @@ My favorite companions these days are AI agents. I craft specialized agents, ski
 
 Two roads, walked at the same time: the **hired road**, through the companies I've worked for, and the **founder's road**, through the products I build at my own studio.
 
-<img src="assets/journey.gif" alt="Pixel art map: the hired road goes from NicNet to Albert Einstein, Q2 Ingressos and Suframa (Paipe), where I am today; the founder's road goes from DustShop to Heartzzu and Ingresser" width="100%"/>
+<img src="assets/journey.gif" alt="Halftone print map: the hired road goes from NicNet to Albert Einstein, Q2 Ingressos and Suframa (Paipe), where I am today; the founder's road goes from DustShop to Heartzzu and Ingresser" width="100%"/>
 
 <table>
   <tr>
@@ -83,6 +83,6 @@ Two roads, walked at the same time: the **hired road**, through the companies I'
 - 🎮 Reading and building apps just for fun.
 
 <div align="center">
-  <img src="assets/adventure.gif" alt="Pixel art: José fishing at the end of a lake pier with a beer and Pandora by his side, watching the mountains at blue dusk" width="100%"/>
+  <img src="assets/adventure.gif" alt="Halftone print illustration: José fishing at the end of a lake pier at blue dusk, with a wheat beer and Pandora, his grey American Bully, sitting by his side under the stars" width="100%"/>
   <p><i>Thanks for visiting. Every good day ends by the lake, with the mountains and a wheat beer glowing buttery yellow in the glass.</i></p>
 </div>
